@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    box{
+    display:none;
+    position:fixed;
+    top:30%;
+    left:35%;
+    background:#fff;
+    padding:20px;
+    border:1px solid #000
+    }
+</style>
+<script src="login.js"></script>
+</head>
+<body>
+    
+<button onclick="openPopup()">Login</button>
+
+<div id="box">
+    <h3>Login</h3>
+    <input id="u" placeholder="username"><br><br>
+    <input id="p" type="password" placeholder="password"><br><br>
+    <button onclick="login()">Submit</button>
+    <button onclick="closePopup()">Close</button>
+    <p id="msg"></p>
+</div>
+</body>
+</html>
+
